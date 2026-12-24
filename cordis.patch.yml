@@ -1,0 +1,22 @@
+# dsh-basalt-monitor bundle layer.
+#
+# `dsh plugin --profile desktop add link:<path>` appends this package to
+# dsh.profile.bundles; boot then merges this insert row. The bundle ships no
+# host: set baseUrl per-profile in ~/.dsh/profiles/<profile>/cordis.patch.yml
+# with an override that matches the entry id (a matching override replaces
+# the complete config, so repeat every key you want to keep):
+#
+#   - id: basalt-monitor
+#     name: dsh-basalt-monitor
+#     config:
+#       baseUrl: "http://your-host:8080"
+#       apiKeyEnv: "BASALT_API_KEY"
+#
+# API keys never belong in this file: use the environment variable named by
+# apiKeyEnv, or BASALT_API_KEY in ~/.dsh/.credentials.yaml (refs section).
+- insert:
+    - id: basalt-monitor
+      name: dsh-basalt-monitor
+      config:
+        baseUrl: ""
+        apiKeyEnv: "BASALT_API_KEY"

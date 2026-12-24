@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Basalt Monitor",
+    "description": "Live model-server dashboard: decode/prefill tok/s, expert placement, GPU temp & power, requests, totals."
+  }
+}

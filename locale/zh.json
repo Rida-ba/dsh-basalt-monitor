@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Basalt 监控",
+    "description": "模型服务实时面板：decode/prefill 速度、专家分布、GPU 温度与功耗、请求历史与累计统计。"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "dsh-basalt-monitor",
+  "version": "0.1.0",
+  "description": "Basalt model-server monitor for DSH — live decode/prefill throughput, expert placement, GPU temp/power, request history and totals in a right-sidebar tab.",
+  "type": "module",
+  "main": "lib/index.js",
+  "scripts": {
+    "test": "node --test scripts/unit.test.mjs"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./icon": "./icon.webp",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "lib/collector.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.webp",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3",
+    "node": ">=20"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-modules"
+      ],
+      "platform": "web"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.1.0",
+    "@deepseek-ai/schemastery": ">=3.18.5 <4",
+    "react": "^18.2.0"
+  },
+  "icon": "./icon.webp",
+  "license": "MIT"
+}
