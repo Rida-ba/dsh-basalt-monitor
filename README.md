@@ -11,7 +11,6 @@ It keeps one persistent SSE connection to the basalt server
 derived view-model to the browser over an authenticated local route, so no CORS
 setup and no browser-side streaming are needed.
 
-![Basalt](icon.webp)
 
 ## Data source
 
