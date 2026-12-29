@@ -11,7 +11,7 @@
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
     "./package.json": "./package.json",
-    "./icon": "./icon.webp",
+    "./icon": "./icon.svg",
     "./locale/*.json": "./locale/*.json"
   },
   "files": [
@@ -20,7 +20,7 @@
     "lib/collector.js",
     "cordis.patch.yml",
     "locale/*.json",
-    "icon.webp",
+    "icon.svg",
     "README.md"
   ],
   "engines": {
@@ -46,6 +46,6 @@
     "@deepseek-ai/schemastery": ">=3.18.5 <4",
     "react": "^18.2.0"
   },
-  "icon": "./icon.webp",
+  "icon": "./icon.svg",
   "license": "MIT"
 }
